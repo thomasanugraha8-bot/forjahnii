@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Jahnvi ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #5a0f2e, #8b1538);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 420px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      position: relative;
+      height: 120px;
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 12px 28px;
+      font-size: 1rem;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+      margin-right: 20px;
+    }
+
+    #no {
+      background: white;
+      color: #8b1538;
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Jahnvi ❤️</h1>
+
+    <p>
+      You walked into my life quietly,<br>
+      but changed everything beautifully.<br><br>
+      So today, I just want to ask you one thing…
+    </p>
+
+    <h2>Will you be my Valentine?</h2>
+
+    <div class="buttons">
+      <button id="yes" onclick="yesClicked()">Yes 💖</button>
+      <button id="no" onmouseover="moveNo()">No 😏</button>
+    </div>
+  </div>
+
+  <script>
+    function moveNo() {
+      const btn = document.getElementById("no");
+      btn.style.left = Math.random() * 250 + "px";
+      btn.style.top = Math.random() * 80 + "px";
+    }
+
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="
+          height:100vh;
+          display:flex;
+          justify-content:center;
+          align-items:center;
+          background:linear-gradient(135deg,#5a0f2e,#8b1538);
+          color:white;
+          text-align:center;
+          font-family:Arial;
+        ">
+          <div>
+            <h1>YAY 💖</h1>
+            <p style="font-size:1.3rem">
+              You just made me the happiest person alive, Jahnvi 🍷❤️<br>
+              This Valentine’s Day is officially ours.
+            </p>
+          </div>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
